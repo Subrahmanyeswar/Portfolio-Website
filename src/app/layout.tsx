@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
-import { Syne, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import dynamic from "next/dynamic";
 import "./globals.css";
 
-const syne = Syne({
-  subsets: ["latin"],
-  weight: ["400", "700"],
+const syne = localFont({
+  src: "./fonts/Syne-Latin.woff2",
+  weight: "400 700",
   variable: "--font-heading",
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const jetbrainsMono = localFont({
+  src: "./fonts/JetBrainsMono-Latin.woff2",
+  weight: "400 500",
   variable: "--font-mono",
   display: "swap",
 });
