@@ -17,7 +17,6 @@ export interface PersonalInfo {
   location: string;
   linkedin: string;
   github: string;
-  huggingface: string;
   portfolio: string;
 }
 
@@ -103,7 +102,6 @@ export const portfolioData: PortfolioData = {
     location: "Andhra Pradesh, India",
     linkedin: "https://www.linkedin.com/in/subrahmanyeswar-kolluru-914694293",
     github: "https://github.com/Subrahmanyeswar",
-    huggingface: "https://huggingface.co/Subrahmanyeswar",
     portfolio: "https://subrahmanyeswarkolluru.vercel.app",
   },
 
@@ -262,6 +260,28 @@ export const portfolioData: PortfolioData = {
       isResearch: true,
     },
     {
+      name: "HERMES — Local-First Autonomous Software Engineering Agent",
+      tagline: "Event-driven autonomous Python agent runtime with DAG planning, adaptive LLM routing, and Chrome CDP verification",
+      description: "Local-first autonomous software engineering agent runtime that converts natural-language goals into dependency-ordered missions, executes multi-file tasks in isolated workspaces with checkpointed state, routes across LLM providers with circuit-breaker failover, and verifies generated web applications via regression tests and live Chrome DevTools Protocol (CDP) checks.",
+      tech: ["Python", "Ollama", "DeepSeek-R1 8B", "Qwen3 8B", "Chrome CDP", "SQLite", "React"],
+      bullets: [
+        "Architected an event-driven Python agent runtime that converts natural-language goals into dependency-ordered missions, executes multi-file tasks in isolated workspaces, and persists checkpoints, runtime state, and live execution telemetry.",
+        "Engineered adaptive multi-provider LLM routing with circuit-breaker failover, staged frontend generation, mission-isolated asset provenance, and autonomous defect diagnosis, targeted repair, and verification across generated applications.",
+        "Validated with 135 passing regression tests and 48 Chrome CDP page-viewport checks across two multi-page websites, covering responsive layouts, interactive workflows, asset integrity, security boundaries, and evidence-based completion.",
+      ],
+      githubUrl: "https://github.com/Subrahmanyeswar/hermes",
+      metrics: [
+        { label: "Regression Tests", value: "135" },
+        { label: "CDP Checks", value: "48" },
+      ],
+      featured: false,
+      keyFeatures: [
+        "DAG mission decomposition & checkpointed runtime",
+        "Adaptive multi-provider LLM routing with circuit breakers",
+        "Autonomous defect diagnosis, targeted repair & Chrome CDP verification",
+      ],
+    },
+    {
       name: "Jarvis AI Assistant",
       tagline: "Modular voice-controlled AI assistant with computer vision, PC automation, and productivity tools",
       description: "A fully modular, voice-enabled AI personal assistant that runs on desktop. Combines natural language chat (Groq API + LLaMA 3), speech-to-text, text-to-speech, face/object recognition security module, and full PC automation into one unified system. Two parallel modules: Security System (face + object detection) and AI Core (chat, productivity, automation).",
@@ -322,7 +342,7 @@ export const portfolioData: PortfolioData = {
     institutionShort: "KARE",
     degree: "B.Tech",
     field: "Artificial Intelligence & Machine Learning",
-    cgpa: "8.27",
+    cgpa: "8.35",
     period: "2023 – 2027",
     location: "Tamil Nadu, India",
     logo: "/kare-logo.jpeg",

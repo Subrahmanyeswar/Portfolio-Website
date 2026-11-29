@@ -20,12 +20,6 @@ const GitHubIcon = () => (
   </svg>
 );
 
-const HuggingFaceIcon = () => (
-  <svg className={styles.socialIcon} viewBox="0 0 24 24" fill="currentColor">
-    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-1.5 7.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zm3 0a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM8.25 13.5c0 0 1.125 2.25 3.75 2.25s3.75-2.25 3.75-2.25.375-.375.75 0 .375.75 0 .75c0 0-1.5 3-4.5 3s-4.5-3-4.5-3c-.375-.375 0-.75 0-.75s.375-.375.75 0z" />
-  </svg>
-);
-
 const MailIcon = () => (
   <svg className={styles.socialIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
     <rect x="2" y="4" width="20" height="16" rx="2" />
@@ -149,7 +143,7 @@ export default function Hero() {
             View Projects
           </a>
           <a
-            href="/resume.pdf?v=3"
+            href="/resume.pdf?v=4"
             download="Subrahmanyeswar Kolluru Resume.pdf"
             className={styles.btnOutline}
           >
@@ -176,15 +170,6 @@ export default function Hero() {
           >
             <GitHubIcon />
             <span>GitHub</span>
-          </a>
-          <a
-            href={personal.huggingface}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.socialLink}
-          >
-            <HuggingFaceIcon />
-            <span>HuggingFace</span>
           </a>
           <a
             href={`mailto:${personal.email}`}

@@ -15,7 +15,6 @@ export default function Footer() {
   const socialLinks = [
     { name: 'GitHub', href: portfolioData.personal.github },
     { name: 'LinkedIn', href: portfolioData.personal.linkedin },
-    { name: 'HuggingFace', href: portfolioData.personal.huggingface },
     { name: 'Email', href: `mailto:${portfolioData.personal.email}` },
   ];
 

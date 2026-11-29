@@ -30,12 +30,12 @@ const containerVariants = {
 };
 
 export default function About() {
-  const { personal, heroStats, projects } = portfolioData;
+  const { personal, heroStats, projects, education } = portfolioData;
 
   // Derive stats logic directly from portfolio.ts data context
   const fpsStat = parseInt(heroStats.find((s) => s.label === "Edge AI")?.value || "447");
   const accStat = parseInt(heroStats.find((s) => s.label === "Face Recognition")?.value || "95");
-  const cgpaStat = 8.27; // From education
+  const cgpaStat = parseFloat(education.cgpa);
   const projectsCount = projects.length;
 
   return (
